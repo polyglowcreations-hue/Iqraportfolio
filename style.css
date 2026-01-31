@@ -1,0 +1,118 @@
+:root {
+    --primary: #1a535c;
+    --secondary: #4ecdc4;
+    --dark: #2f3e46;
+    --light: #f8f9fa;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+    scroll-behavior: smooth; 
+}
+
+body { color: #333; line-height: 1.6; overflow-x: hidden; }
+
+/* Navbar Fix */
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 15px 8%; 
+    background: white; 
+    position: fixed; 
+    width: 100%; 
+    top: 0; 
+    z-index: 1000; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+}
+
+.logo { font-weight: 700; font-size: 1.5rem; color: var(--primary); }
+.logo span { color: var(--secondary); }
+.nav-links { display: flex; list-style: none; }
+.nav-links li a { text-decoration: none; color: var(--dark); margin-left: 25px; font-weight: 500; transition: 0.3s; }
+
+/* --- Hero Section Fix --- */
+.hero { 
+    height: 100vh; 
+    /* Background image ko control karne ke liye ye settings zaroori hain */
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=1350&q=80'); 
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed; /* Is se background scroll nahi hoga */
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: white; 
+    padding-top: 80px; 
+}
+
+.hero-content {
+    max-width: 800px;
+    z-index: 2;
+}
+
+/* Profile Image Container Fix */
+.profile-img-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img { 
+    width: 180px; 
+    height: 180px; 
+    border-radius: 50%; 
+    border: 5px solid var(--secondary); 
+    object-fit: cover; 
+    box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+    background: white; /* Agar picture load na ho toh white circle dikhe */
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.hero-tags span { 
+    background: var(--secondary); 
+    padding: 5px 15px; 
+    border-radius: 20px; 
+    font-size: 0.8rem; 
+    margin: 5px; 
+    display: inline-block; 
+}
+
+.btn { 
+    display: inline-block; 
+    margin-top: 25px; 
+    padding: 12px 35px; 
+    background: var(--secondary); 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 50px; 
+    font-weight: 600; 
+    transition: 0.3s; 
+}
+
+/* --- Baqi Sections --- */
+.section { padding: 80px 8%; }
+.bg-light { background: var(--light); }
+.bg-dark { background: var(--dark); color: white; }
+.section-title { text-align: center; font-size: 2.2rem; margin-bottom: 40px; color: var(--primary); }
+
+.about-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Footer Fix */
+footer { background: #1b262c; color: white; text-align: center; padding: 60px 8% 20px; }
+.contact-box a { color: var(--secondary); text-decoration: none; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .profile-img { width: 140px; height: 140px; }
+    .nav-links { display: none; }
+}
